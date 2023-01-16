@@ -1,0 +1,103 @@
+# It appears blurry on my high-resolution screen.
+
+Follow it:
+
+1. Find the executable program/shortcut of Rainmeter.
+
+2. Right-click it, and select "properties".
+
+3. Select "compatibility" page.
+
+4.1. To Windows 10/11: click "change high DPI settings", check "override high DPI scaling behavior", and change "scaling performed by" to "application".
+
+4.2. To Windows 7/8/8.1: check "Disable display scaling on high DPI settings".
+
+5. Confirm all and restart Rainmeter process.
+
+# It slowed down my computer.
+
+By deactivating some skins, you can optimize the performance of your computer.
+
+You may need to update to Rainmeter 4.5, as it's a significant improvement in performance.
+
+We would recommend avoiding using something high-occupancy, e.g. skins with web parser modules and visualizer.
+
+# Some widgets behave abnormally.
+
+Please try to refresh them, or restart Rainmeter process.
+
+To widgets with system monitoring, restart Perfmon.exe, then refresh the skin.
+
+To widgets with web parser modules, check your Internet connection and settings of the skin.
+
+# Datas are inaccurate.
+
+## About CPU usage
+
+You can modify the source through the settings of skin.
+
+## About timing
+
+Due to problems with the Rainmeter mechanism, timing is not directly related to system time. That said, you shouldn't actually use the Rainmeter skin for accurate timing.
+
+## About Windows 8/8.10/10/11 "Computer Uptime" display abnormal issue
+
+Due to its default "hybrid shutdown" (called "fast startup" in the system) mechanism, the computer does not shut down completely after performing "shutdown", but enters a "sleep" state. At this point, Rainmeter does not consider it a complete shutdown of the system, so it does not reset the time to zero.
+
+# I accidentally set a Panel\Config to be Click Through, now I can't access it.
+
+Press and hold Ctrl and right-click it, then uncheck that option.
+
+# Media Control doesn't work with my media player. What to do?
+
+First of all, you need to make sure you're using one of these players and that you set its setting correctly. (For example, Windows Media Player is WMP, iTunes is ITUNES, and so on)
+
+Here is a list of the players:
+
+## Fully support
+
+|Item|Description|
+|-|-|
+|AIMP|AIMP|
+|CAD|foobar2000; J. River Media Center; Media Jukebox|
+|ITUNES|iTunes|
+|WINAMP|Winamp|
+|WMP|Windows Media Player|
+
+## Not fully supported
+
+|Item|Description|
+|-|-|
+|SPOTIFY|Spotify|
+|WLM|Last.fm Client; TTPlayer; OpenPandora; Zune|
+
+# [Advanced] The extra datas displayed in "CPU", "Driver", "GPU" and "RAM" are incorrect. How do I fix this?
+
+First, the data read by these skins comes from the registry. If the data shows errors, it is possible to read the registry key incorrectly. To correct them, modify them through the skin settings.
+
+You can find this data in the registry. To view them, open the Registry Editor and go to:
+
+> Computer\HKEY_CURRENT_USER\Software\FinalWire\AIDA64\SensorValues
+
+This is a list of data for the AIDA64 sensor.
+
+The key value name is interpreted as follows:
+
+> Layer 1: "Label" or "Value". What we need is the latter.
+>
+> Layer 2: A single letter, such as P, S, T, or V, means power, state, temperature, or voltage, respectively.
+>
+> Layer 3: Short name for hardware.
+>
+> Layer 4: Serial number.
+>
+> (Layer 5: Suffix.)
+
+Take "Value.VGPU1" as an example, its separation can be seen as:
+
+> Value   V   GPU   1
+
+It means the "Value" of the "V (voltage)" of the "1(st)" "GPU (graphics card)", the value of the voltage of the 1st graphics card.
+
+Copy the name of the key value (note that it is the name and not its value), and then open the settings of the skin you want to modify. Select the object you want to fix, then paste, and press Enter to confirm.
+
