@@ -1,3 +1,13 @@
+# Install Quanto
+
+1. Go to [Rainmeter Offcial Website](https://rainmeter.net), then click "Download". Follow the instructions to install.
+
+> For some high-resolution screen users, please read [this](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#it-appears-blurry-on-my-high-resolution-screen).
+
+2. Back here and [download the latest release](https://github.com/SteveHsuDrawing/quanto/releases).
+
+3. Run it, and click "Install".
+
 # General usages of skins
 
 ![101](https://user-images.githubusercontent.com/122773837/212695158-8dd020ee-1f46-476a-8d02-fd70f51fe590.png)
