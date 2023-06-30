@@ -1,3 +1,13 @@
+> # Index
+>
+> [Install Quanto](https://github.com/SteveHsuDrawing/quanto/wiki/Get-started#install-quanto)
+>
+> [General usages of skins](https://github.com/SteveHsuDrawing/quanto/wiki/Get-started#general-usages-of-skins)
+>
+> [Common context menu](https://github.com/SteveHsuDrawing/quanto/wiki/Get-started#common-context-menu)
+>
+> [Textbox](https://github.com/SteveHsuDrawing/quanto/wiki/Get-started#textbox)
+
 # Install Quanto
 
 1. Go to [Rainmeter Offcial Website](https://rainmeter.net), then click "Download". Follow the instructions to install.
