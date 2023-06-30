@@ -1,3 +1,22 @@
+> # Index
+>
+> [[IMPORTANT] How to configure AIDA64?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#important-how-to-configure-aida64)
+>
+> [It appears blurry on my high-resolution screen.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#it-appears-blurry-on-my-high-resolution-screen)
+>
+> [It slowed down my computer.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#it-slowed-down-my-computer)
+>
+> [Some widgets behave abnormally.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#some-widgets-behave-abnormally)
+>
+> [Datas are inaccurate.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#datas-are-inaccurate)
+>
+> [I accidentally set a Panel\Config to be Click Through, now I can't access it.](I accidentally set a Panel\Config to be Click Through, now I can't access it.)
+>
+> [Media Control doesn't work with my media player.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#media-control-doesnt-work-with-my-media-player)
+>
+> [[Advanced] The extra datas displayed in "CPU", "Driver", "GPU" and "RAM" are incorrect. How do I fix this?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#advanced-the-extra-datas-displayed-in-cpu-driver-gpu-and-ram-are-incorrect-how-do-i-fix-this)
+
+
 # [IMPORTANT] How to configure AIDA64?
 
 First, [download AIDA64 Extreme or other versions](https://www.aida64.com/). And then:
