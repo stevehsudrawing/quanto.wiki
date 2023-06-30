@@ -10,7 +10,7 @@
 >
 > [Datas are inaccurate.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#datas-are-inaccurate)
 >
-> [I accidentally set a Panel\Config to be Click Through, now I can't access it.](I accidentally set a Panel\Config to be Click Through, now I can't access it.)
+> [I accidentally set a Panel\Config to be Click Through, now I can't access it.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#i-accidentally-set-a-panelconfig-to-be-click-through-now-i-cant-access-it)
 >
 > [Media Control doesn't work with my media player.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#media-control-doesnt-work-with-my-media-player)
 >
