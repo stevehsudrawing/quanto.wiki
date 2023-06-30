@@ -60,7 +60,7 @@ Due to its default "hybrid shutdown" (called "fast startup" in the system) mecha
 
 Press and hold Ctrl and right-click it, then uncheck that option.
 
-# Media Control doesn't work with my media player. What to do?
+# Media Control doesn't work with my media player.
 
 First of all, you need to make sure you're using one of these players and that you set its setting correctly. (For example, Windows Media Player is WMP, iTunes is ITUNES, and so on)
 
