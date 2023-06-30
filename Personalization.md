@@ -1,3 +1,8 @@
+>
+>
+>
+>
+
 # Global Settings
 
 ![212696970-e89f145f-769d-46a5-b344-2bb81798072b](https://github.com/SteveHsuDrawing/quanto/assets/122773837/9f2de34f-e467-4ed1-85b5-18bd61877445)
