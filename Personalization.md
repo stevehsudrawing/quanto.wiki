@@ -1,6 +1,6 @@
 # Global Settings
 
-![301](https://user-images.githubusercontent.com/122773837/212696970-e89f145f-769d-46a5-b344-2bb81798072b.png)
+![212696970-e89f145f-769d-46a5-b344-2bb81798072b](https://github.com/SteveHsuDrawing/quanto/assets/122773837/9f2de34f-e467-4ed1-85b5-18bd61877445)
 
 Set the global style of skins easily and freely.
 
@@ -8,7 +8,7 @@ Set the global style of skins easily and freely.
 
 # Add Skins
 
-![302](https://user-images.githubusercontent.com/122773837/212697292-d826138e-5ef6-45ad-9241-7a8f42b8e225.png)
+![212696970-e89f145f-769d-46a5-b344-2bb81798072b](https://github.com/SteveHsuDrawing/quanto/assets/122773837/ede74f70-a43e-40ec-8d5c-71e70a3dd9ec)
 
 Press the "Add" icon to add/switch skin (style). The newly added skin will appear in the upper left corner of the desktop or in its original position.
 
@@ -16,7 +16,7 @@ Press "↗" button to move the skin to the right top of the window.
 
 ## Shortcuts
 
-![303](https://user-images.githubusercontent.com/122773837/212697440-800e1ffe-c2b2-401a-b414-80f67066cf14.png)
+![212696970-e89f145f-769d-46a5-b344-2bb81798072b](https://github.com/SteveHsuDrawing/quanto/assets/122773837/dba3a0a2-d856-4d00-9508-19066a15cd23)
 
 For preset program shortcuts: Right-click the icon for which you want to modify the preset shortcut. In the pop-up Browse window, select the new target it points to.
 
