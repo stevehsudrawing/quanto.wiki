@@ -49,17 +49,19 @@ Follow it:
 
 By deactivating some skins, you can optimize the performance of your computer.
 
-You may need to update to Rainmeter 4.5, as it's a significant improvement in performance.
-
 We would recommend avoiding using something high-occupancy, e.g. skins with web parser modules and visualizer.
 
 # Some widgets behave abnormally.
 
 Please try to refresh them, or restart Rainmeter process.
 
-To widgets with system monitoring, restart Perfmon.exe, then refresh the skin.
+## To widgets with system monitoring
 
-To widgets with web parser modules, check your Internet connection and settings of the skin.
+Restart Perfmon.exe, then refresh the skin.
+
+## To widgets with web parser modules
+
+Check your Internet connection and settings of the skin.
 
 # Datas are inaccurate.
 
@@ -81,26 +83,17 @@ Press and hold Ctrl and right-click it, then uncheck that option.
 
 # Media Control doesn't work with my media player.
 
-First of all, you need to make sure you're using one of these players and that you set its setting correctly. (For example, Windows Media Player is WMP, iTunes is ITUNES, and so on)
+> This entry describes the features of the upcoming release.
 
-Here is a list of the players:
+First of all, you need to make sure you're using one of these players and that you set its setting correctly.
 
-## Fully support
+There are 3 plugins available:
 
-|Item|Description|
-|-|-|
-|AIMP|AIMP|
-|CAD|foobar2000; J. River Media Center; Media Jukebox|
-|ITUNES|iTunes|
-|WINAMP|Winamp|
-|WMP|Windows Media Player|
-
-## Not fully supported
-
-|Item|Description|
-|-|-|
-|SPOTIFY|Spotify|
-|WLM|Last.fm Client; TTPlayer; OpenPandora; Zune|
+|Plugin Name|Provider|Supported Players|Additional Conditions|Details|
+|-|-|-|-|-|
+|NowPlaying|Rainmeter|[List on Rainmeter Manual](https://docs.rainmeter.net/manual/measures/nowplaying/#playerlist)|-|[Rainmeter Manual](https://docs.rainmeter.net/manual/measures/nowplaying)|
+|[MediaPlayer](https://github.com/i2002/RainmeterMediaPlayer)|i2002|Players which uses Windows API.|Windows 10 1809 or newer is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=39164)
+|[WebNowPlaying](https://github.com/keifufu/WebNowPlaying-Redux-Rainmeter)|tjhrulz|[List on refered repository](https://github.com/keifufu/WebNowPlaying-Redux#supported-websites)|[A browser extension](https://github.com/keifufu/WebNowPlaying-Redux#installing) is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=26619)
 
 # [Advanced] The extra datas displayed in "CPU", "Driver", "GPU" and "RAM" are incorrect. How do I fix this?
 
