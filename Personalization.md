@@ -1,7 +1,10 @@
+> # Index
 >
+> [Global Settings](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#global-settings)
 >
+> [Add Skins](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#add-skins)
 >
->
+> [Specific settings of a skin](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#specific-settings-of-a-skin)
 
 # Global Settings
 
