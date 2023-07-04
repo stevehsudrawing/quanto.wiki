@@ -30,7 +30,7 @@ Hold down the left button and drag to move it.
 
 Right-click to show its context menu. It's important to know that you can learn more about the features through it.
 
-> Hold Ctrl and right-click to ignore the status (includes "click through") and display the general context menu.
+> Hold Ctrl and right-click to display the general context menu without its status (includes "click through").
 
 Middle-click to switch its scale/style (if available). Many skins have alternative scales/styles.
 
