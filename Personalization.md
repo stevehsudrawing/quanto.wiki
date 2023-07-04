@@ -1,20 +1,20 @@
 > # Index
 >
-> [Global Settings](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#global-settings)
->
-> [Add Skins](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#add-skins)
+> ["Settings of Quanto" Window](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#settings-of-quanto-window)
 >
 > [Specific settings of a skin](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#specific-settings-of-a-skin)
 
-# Global Settings
+# "Settings of Quanto" Window
+
+## Global Settings
+
+> This entry describes the features of the upcoming release.
 
 ![212696970-e89f145f-769d-46a5-b344-2bb81798072b](https://github.com/SteveHsuDrawing/quanto/assets/122773837/9f2de34f-e467-4ed1-85b5-18bd61877445)
 
 Set the global style of skins easily and freely.
 
-**In particular, please set the opacity and scaling CAREFULLY, which can make Quanto IMPOSSIBLE to use.**
-
-# Add Skins
+## Add Skins
 
 ![212696970-e89f145f-769d-46a5-b344-2bb81798072b](https://github.com/SteveHsuDrawing/quanto/assets/122773837/ede74f70-a43e-40ec-8d5c-71e70a3dd9ec)
 
@@ -22,7 +22,7 @@ Press the "Add" icon to add/switch skin (style). The newly added skin will appea
 
 Press "↗" button to move the skin to the right top of the window.
 
-## Shortcuts
+### Shortcuts
 
 ![212696970-e89f145f-769d-46a5-b344-2bb81798072b](https://github.com/SteveHsuDrawing/quanto/assets/122773837/dba3a0a2-d856-4d00-9508-19066a15cd23)
 
