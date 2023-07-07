@@ -15,6 +15,8 @@
 > [Media Control doesn't work with my media player.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#media-control-doesnt-work-with-my-media-player)
 >
 > [[Advanced] The extra datas displayed in "CPU", "Driver", "GPU" and "RAM" are incorrect. How do I fix this?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#advanced-the-extra-datas-displayed-in-cpu-driver-gpu-and-ram-are-incorrect-how-do-i-fix-this)
+>
+> [[Advanced] What is a weather API key and why? How do I get my own one?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#advanced-what-is-a-weather-api-key-and-why-how-do-i-get-my-own-one)
 
 
 # [IMPORTANT] How to configure AIDA64?
@@ -55,25 +57,17 @@ We would recommend avoiding using something high-occupancy, e.g. skins with web 
 
 Please try to refresh them, or restart Rainmeter process.
 
-## To widgets with system monitoring
+**To widgets with system monitoring:** Restart Perfmon.exe, then refresh the skin.
 
-Restart Perfmon.exe, then refresh the skin.
-
-## To widgets with web parser modules
-
-Check your Internet connection and settings of the skin.
+**To widgets with web parser modules:** Check your Internet connection and settings of the skin.
 
 # Datas are inaccurate.
 
-## About CPU usage
+**About CPU usage:** You can modify the source through Skin Settings.
 
-You can modify the source through the settings of skin.
+**About timing:** Due to problems with the Rainmeter mechanism, timing is not directly related to system time. So you shouldn't actually use the Rainmeter skin for accurate timing.
 
-## About timing
-
-Due to problems with the Rainmeter mechanism, timing is not directly related to system time. That said, you shouldn't actually use the Rainmeter skin for accurate timing.
-
-## About Windows 8/8.10/10/11 "Computer Uptime" display abnormal issue
+## About "Windows 8/8.10/10/11 'Computer Uptime' displays abnormally" issue
 
 Due to its default "hybrid shutdown" (called "fast startup" in the system) mechanism, the computer does not shut down completely after performing "shutdown", but enters a "sleep" state. At this point, Rainmeter does not consider it a complete shutdown of the system, so it does not reset the time to zero.
 
@@ -91,9 +85,9 @@ There are 3 plugins available:
 
 |Plugin Name|Provider|Supported Players|Additional Conditions|Details|
 |-|-|-|-|-|
-|NowPlaying|Rainmeter|[List on Rainmeter Manual](https://docs.rainmeter.net/manual/measures/nowplaying/#playerlist)|-|[Rainmeter Manual](https://docs.rainmeter.net/manual/measures/nowplaying)|
+|NowPlaying|Rainmeter|[View on Rainmeter Manual](https://docs.rainmeter.net/manual/measures/nowplaying/#playerlist)|-|[Rainmeter Manual](https://docs.rainmeter.net/manual/measures/nowplaying)|
 |[MediaPlayer](https://github.com/i2002/RainmeterMediaPlayer)|i2002|Players which uses Windows API.|Windows 10 1809 or newer is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=39164)
-|[WebNowPlaying](https://github.com/keifufu/WebNowPlaying-Redux-Rainmeter)|tjhrulz|[List on refered repository](https://github.com/keifufu/WebNowPlaying-Redux#supported-websites)|[A browser extension](https://github.com/keifufu/WebNowPlaying-Redux#installing) is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=26619)
+|[WebNowPlaying](https://github.com/keifufu/WebNowPlaying-Redux-Rainmeter)|tjhrulz|[View on refered repository](https://github.com/keifufu/WebNowPlaying-Redux#supported-websites)|[A browser extension](https://github.com/keifufu/WebNowPlaying-Redux#installing) is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=26619)
 
 # [Advanced] The extra datas displayed in "CPU", "Driver", "GPU" and "RAM" are incorrect. How do I fix this?
 
@@ -125,3 +119,40 @@ It means the "Value" of the "V (voltage)" of the "1(st)" "GPU (graphics card)", 
 
 Copy the name of the key value (note that it is the name and not its value), and then open the settings of the skin you want to modify. Select the object you want to fix, then paste, and press Enter to confirm.
 
+# [Advanced] What is a weather API key and why? How do I get my own one?
+
+> This entry describes the features of the upcoming release.
+
+Quanto uses **OpenWeatherMap** to receive weather informations, which requires a valid API key.
+
+> **API key is everything you need to call for weather data**
+>
+> Please, use your API key in every API call you make. Our platform only processes the API requests with an API key included. The API keys linked to your account are used to take count of the calls you make to OpenWeather platform.
+>
+> -- [OpenWeatherMap](https://openweathermap.org/appid)
+
+Quanto has a default API key, but you may need to get your own API key when the number of visits is reached.
+
+## How to get one?
+
+### 1. Create an account
+
+Go to [this page](https://home.openweathermap.org/users/sign_up) and register a new account or sign in, if you're already have one.
+
+You can left "Company" input blank, and in "Purpose" input select "Weather widget or app".
+
+### 2. Confirm your e-mail address
+
+An e-mail with a link will be sent to your entered e-mail address. Open it and click on the confirmation link.
+
+### 3. Get your API key
+
+Go to your [API keys](https://home.openweathermap.org/api_keys) page and copy your key.
+
+![image](https://github.com/SteveHsuDrawing/quanto/assets/122773837/331df399-df28-4745-acd8-f4543a440864)
+
+### 4. Apply it
+
+Open Global Settings and go to Region Settings page, click the textbox in API Key option, then paste and press Enter.
+
+> If you going to use this API key for another skins, keep in mind that it would only work if the skins uses OpenWeatherMap as forecast provider.
