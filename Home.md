@@ -1,4 +1,4 @@
-Welcome to the Quanto wiki!
+![3](https://github.com/SteveHsuDrawing/quanto/assets/122773837/c7070abb-a9cf-40b4-80f9-1f7699e35afd)
 
 ---
 
