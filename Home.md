@@ -15,3 +15,7 @@ Welcome to the Quanto wiki!
 > ## [Troubleshooting](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting)
 >
 > This article describes some common issues and how to fix them.
+>
+> ## Developer
+>
+> Learn how to make an Add-on for Quanto. (Future feature)
