@@ -4,7 +4,15 @@
 >
 > [Specific settings of a skin](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#specific-settings-of-a-skin)
 
-# "Settings of Quanto" Window
+# "Quanto Settings" Window
+
+The window is looked like this:
+
+<img width="1020" alt="202308022134" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/e3fea950-b600-4031-8e35-24d808ed6cee">
+
+## User's name and image
+
+These settings will only apply to Quanto.
 
 ## Global Settings
 
@@ -12,7 +20,7 @@
 
 ![212696970-e89f145f-769d-46a5-b344-2bb81798072b](https://github.com/SteveHsuDrawing/quanto/assets/122773837/9f2de34f-e467-4ed1-85b5-18bd61877445)
 
-Set the global style of skins easily and freely.
+Set the global style of skins easily and freely. These settings will only apply to Quanto.
 
 ## Add Skins
 
