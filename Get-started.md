@@ -1,4 +1,4 @@
-> # Index
+> # Content
 >
 > [Install Quanto](https://github.com/SteveHsuDrawing/quanto/wiki/Get-started#install-quanto)
 >
