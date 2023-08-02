@@ -16,6 +16,6 @@
 >
 > This article describes some common issues and how to fix them.
 >
-> ## Documentation
+> ## Quanto Add-ons
 >
-> Learn how to make your own widgets, even an Add-on for Quanto. (Future feature)
+> Learn about Quanto Add-ons. (For users and developers)
