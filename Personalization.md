@@ -1,4 +1,4 @@
-> # Index
+> # Content
 >
 > ["Settings of Quanto" Window](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#settings-of-quanto-window)
 >
