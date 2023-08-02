@@ -1,4 +1,4 @@
-> # Index
+> # Content
 >
 > [[IMPORTANT] How to configure AIDA64?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#important-how-to-configure-aida64)
 >
