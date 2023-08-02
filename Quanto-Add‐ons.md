@@ -2,11 +2,11 @@
 
 > # Content
 > 
-> [What's it?]
+> [What's it?](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons/#whats-it)
 > 
-> [For users]
+> [For users](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons/#for-users)
 > 
-> [For developers]
+> [For developers](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons/#for-developers)
 
 # What's it?
 
