@@ -1,4 +1,4 @@
-![3](https://github.com/SteveHsuDrawing/quanto/assets/122773837/c7070abb-a9cf-40b4-80f9-1f7699e35afd)
+![2](https://github.com/SteveHsuDrawing/quanto/assets/122773837/d0bd8b04-bc82-4a6c-a7f2-e3ea1a4cbe2d)
 
 ---
 
