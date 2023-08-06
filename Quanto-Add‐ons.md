@@ -34,4 +34,4 @@ When you downloaded a Add-on (usually a compressed package like this) and want t
 
 # For developers
 
-Here is a Developer Document.
+Here is a [Developer Document](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)).
