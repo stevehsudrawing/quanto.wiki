@@ -1,0 +1,130 @@
+# What's Add-on
+
+Quanto Add-ons is an extension of Quanto that allows users to create their own widgets based on the look and feel of Quanto.
+
+To create an Add-on, you first need to understand the Add-on file structure and details.
+
+A demonstration Add-on is prepared here.
+
+## A possible directory tree
+
+```
+Fluent_Design
+    \-- Addons
+        \-- (AddonFolderName) (!)
+            |-- @ (!)
+            |   |-- (AnyFolder)
+            |   |   \-- (AnyFiles)
+            |   |-- Language (!)
+            |   |   |-- en-us.inc (!)
+            |   |   \-- (AnyLanguageCode).inc
+            |   |-- Pages (!)
+            |   |   |-- AddSkins_11.inc (!)
+            |   |   |-- AddSkins_Global.inc (!)
+            |   |   \-- AddSkins_(AnyIndex).inc
+            |   |-- Global.inc (!)
+            |   \-- PackIcon.png (!)
+            \-- (AnyPanelCategory)
+                \-- (AnyPanelName)
+                    \-- (AnySizeOrStyle).ini
+```
+
+Among them, "(!)" Represents the required folder/file. These files are described in detail in the following entries.
+
+# Folder/file description
+
+## AddonFolderName / Add-on folder name
+
+This name is **ONLY allowed to have English letters and numbers**, without any punctuation marks or special symbols, as it is also used in variables.
+
+|Sample|Is it right?|
+|-|-|
+|Sample|✓|
+|Samp10|✓|
+|Sam#ple#|X|
+|Sam(ple)|X|
+|Sam[ple]|X|
+|Ṡȧṁṗĺė|X|
+
+## @ / Resources Folder
+
+### Global.inc / Global configuration file
+
+The document must have the following paragraphs:
+
+```INI
+[Variables]
+AddonFolderName=(AddonFolderName)
+@include=#@#Global.inc
+@include2=#ROOTCONFIGPATH#Addons\#AddonFolderName#\@\Language\Global.inc
+@include3=#ROOTCONFIGPATH#Addons\#AddonFolderName#\@\Language\en-us.inc
+```
+
+If you need multilingual support, add a line:
+
+```INI
+@include4=#ROOTCONFIGPATH#Addons\#AddonFolderName#\@\Language\#Language#.inc
+```
+
+> This needs to take into account the languages currently supported by Quanto. If you use a language that is not supported by the current version of Quanto, it will not take effect. If you are interested, welcome to [join the translation project](https://github.com/SteveHsuDrawing/quanto/blob/main/CONTRIBUTION.md#Translation).
+
+### PackIcon.png / Pack Icon
+
+Icons are preferably square. Here is the default icon:
+
+![PackIcon](https://github.com/SteveHsuDrawing/quanto/assets/122773837/8b48b9d8-ed97-49dd-a7a4-3b133a771840)
+
+### Language / Language folder
+
+#### Global.inc / Global language file
+
+The document must have the following paragraphs:
+
+```INI
+[Variables]
+AO_Inf.(AddonFolderName).Name=(Name on display. Half-width special symbols are not allowed)
+AO_Inf.(AddonFolderName).Description=(A short description)
+AO_Inf.(AddonFolderName).Version=(Version. e.g. 1.0.0)
+AO_Inf.(AddonFolderName).Author=(Author's name)
+AO_Inf.(AddonFolderName).License=(License. Optional)
+AO_Inf.(AddonFolderName).ApplyTo=(Applicable version. You can fill in the current version. e.g. 1.31 Release)
+```
+
+#### en-us.inc / English language file
+
+Please write the pronoun of the term or sentence under the section `[Variables]`, and then write its display. e.g.
+
+```INI
+[Variables]
+T.Sample=Sample
+OT.Try_it=&Try it
+S.Widget_Sample.1=The quick brown fox jumped over the lazy dog.
+```
+
+Above, "T" is the term prefix, "OT" is the context menu option prefix, and "S" is the sentence prefix.
+
+> It should be noted that:
+>
+> * In the context menu, the "T" in "**&T**ry it" is underlined. Pressing the "T" key at this point will also perform the operation, just like clicking the item with the mouse.
+>
+> * When you need to wrap lines in a paragraph, insert `#CRLF#` in the line breaks instead of just wrapping.
+
+When you need to use the word "Sample" in the String Meter in the panel, enter the variable `#T.Sample#`.
+
+> Of course, you can also write directly, but this may not be conducive to possible subsequent multilingual adaptation.
+
+#### Other language files
+
+For other language files, name the file in ISO 639-1 and ISO 3166-2 formats. Such as: `en-us`, `zh-cn`, etc.
+
+It is best to have the same number of lines as the English language file above.
+
+### Pages / Pages folder
+
+#### AddSkins_Global.inc / Global configuration for the Add Skins page
+
+#### AddSkins_11.inc / Configuration on page 1 of "Add Skins" category 1
+
+#### AddSkins_XY.inc / Configuration on page Y of "Add Skins" category X
+
+# How to write a skin in Quanto
