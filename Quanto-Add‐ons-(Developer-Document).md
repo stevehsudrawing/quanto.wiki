@@ -1,6 +1,6 @@
-> This entry describes the features of the upcoming release.
+> This page describes the features of the upcoming release.
 
-> This entry is still under writing.
+> This page is still under writing.
 
 # What's Add-on
 
@@ -13,25 +13,25 @@ A demonstration Add-on is prepared here.
 ## A possible directory tree
 
 * Addons
-   * [AddonFolderName](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addonfoldername--add-on-folder-name)
-      * [@](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#--resources-folder)
+   * [**AddonFolderName**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addonfoldername--add-on-folder-name)
+      * [**@**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#--resources-folder)
          * AnyFolder
             * AnyFiles
-         * [Language](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#language--language-folder)
-            * [en-us.inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#en-usinc--english-language-file)
-            * [Global.inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#globalinc--global-language-file)
+         * [**Language**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#language--language-folder)
+            * [**en-us.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#en-usinc--english-language-file)
+            * [**Global.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#globalinc--global-language-file)
             * [AnyLanguageCode.inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#other-language-files)
-         * [Pages](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#pages--pages-folder)
-            * [AddSkins_11.inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_11inc--configuration-on-page-1-of-add-skins-category-1)
-            * [AddSkins_Global.inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_globalinc--global-configuration-for-the-add-skins-page)
+         * [**Pages**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#pages--pages-folder)
+            * [**AddSkins_11.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_11inc--configuration-on-page-1-of-add-skins-category-1)
+            * [**AddSkins_Global.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_globalinc--global-configuration-for-the-add-skins-page)
             * [AddSkins_(AnyIndex).inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_xyinc--configuration-on-page-y-of-add-skins-category-x)
-         * [Global.inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#globalinc--global-configuration-file)
-         * [PackIcon.png](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#packiconpng--pack-icon)
+         * [**Global.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#globalinc--global-configuration-file)
+         * [**PackIcon.png**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#packiconpng--pack-icon)
       * AnyPanelCategory
          * AnyPanelName
             * AnySizeOrStyle.ini
 
-Among them, hyperlinks represents the required folder/file. These files are described in detail in the following entries.
+Among them, words with bold font represent required folder/file. These files are described in detail in the following entries.
 
 # Folder/file description
 
