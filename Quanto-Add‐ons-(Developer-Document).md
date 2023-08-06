@@ -1,3 +1,7 @@
+> This entry describes the features of the upcoming release.
+
+> This entry is still under writing.
+
 # What's Add-on
 
 Quanto Add-ons is an extension of Quanto that allows users to create their own widgets based on the look and feel of Quanto.
