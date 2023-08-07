@@ -12,30 +12,46 @@ A demonstration Add-on is prepared here.
 
 ## A possible directory tree
 
-* Addons
-   * [**AddonFolderName**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addonfoldername--add-on-folder-name)
-      * [**@**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#--resources-folder)
-         * AnyFolder
-            * AnyFiles
-         * [**Language**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#language--language-folder)
-            * [**en-us.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#en-usinc--english-language-file)
-            * [**Global.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#globalinc--global-language-file)
-            * [AnyLanguageCode.inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#other-language-files)
-         * [**Pages**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#pages--pages-folder)
-            * [**AddSkins_11.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_11inc--configuration-on-page-1-of-add-skins-category-1)
-            * [**AddSkins_Global.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_globalinc--global-configuration-for-the-add-skins-page)
-            * [AddSkins_(AnyIndex).inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_xyinc--configuration-on-page-y-of-add-skins-category-x)
-         * [**Global.inc**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#globalinc--global-configuration-file)
-         * [**PackIcon.png**](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#packiconpng--pack-icon)
-      * AnyPanelCategory
-         * AnyPanelName
-            * AnySizeOrStyle.ini
+* 📁 Addons
+   * [📁 ***Sample*** (Add-on folder name)](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#add-on-folder-name)
+      * [📁 ***@***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#--resources-folder)
+         * 📁 (Any folder)
+            * 📄 (Any files)
+         * [📁 ***Language***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#language--language-folder)
+            * [📄 ***en-us.inc***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#en-usinc--english-language-file)
+            * [📄 ***Global.inc***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#globalinc--global-language-file)
+            * [📄 (Any language code).inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#other-language-files)
+         * [📁 ***Pages***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#pages--pages-folder)
+            * [📄 ***AddSkins_11.inc***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_11inc--configuration-on-page-1-of-add-skins-category-1)
+            * [📄 ***AddSkins_Global.inc***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_globalinc--global-configuration-for-the-add-skins-page)
+            * [📄 AddSkins_(Any index).inc](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#addskins_xyinc--configuration-on-page-y-of-add-skins-category-x)
+         * 📁 [***PreviewIcon***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#previewicon--preview-icons)
+            * 🖼️ Sample.CategoryA_AAA.png
+            * 🖼️ Sample.CategoryA_BBB.png
+            * 🖼️ Sample.CategoryB_CCC.png
+            * 🖼️ Sample.CategoryB_DDD.png
+         * [📄 ***Global.inc***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#globalinc--global-configuration-file)
+         * [🖼️ ***PackIcon.png***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#packiconpng--pack-icon)
+      * 📁 CategoryA
+         * 📁 AAA
+            * 📄 1x1.ini
+            * 📄 2x2.ini
+         * 📁 BBB
+            * 📄 4x2.ini
+            * 📄 4x4.ini
+      * 📁 CategoryB
+         * 📁 CCC
+            * 📄 1x1.ini
+            * 📄 2x2.ini
+         * 📁 DDD
+            * 📄 4x2.ini
+            * 📄 4x4.ini
 
 Among them, words with bold font represent required folder/file. These files are described in detail in the following entries.
 
 # Folder/file description
 
-## AddonFolderName / Add-on folder name
+## Add-on folder name
 
 This name is **ONLY allowed to have English letters and numbers**, without any punctuation marks or special symbols, as it is also used in variables.
 
@@ -74,7 +90,7 @@ If you need multilingual support, add a line:
 
 Icons are preferably square. Here is the default icon:
 
-![PackIcon](https://github.com/SteveHsuDrawing/quanto/assets/122773837/8b48b9d8-ed97-49dd-a7a4-3b133a771840)
+<div align="center"><img src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/8b48b9d8-ed97-49dd-a7a4-3b133a771840" width=64></div>
 
 ### Language / Language folder
 
@@ -90,6 +106,9 @@ AO_Inf.(AddonFolderName).Version=(Version. e.g. 1.0.0)
 AO_Inf.(AddonFolderName).Author=(Author's name)
 AO_Inf.(AddonFolderName).License=(License. Optional)
 AO_Inf.(AddonFolderName).ApplyTo=(Applicable version. You can fill in the current version. e.g. 1.31 Release)
+
+(AddonFolderName).(CategoryName)_(SkinName).Styles=...
+...
 ```
 
 #### en-us.inc / English language file
@@ -115,6 +134,8 @@ When you need to use the word "Sample" in the String Meter in the panel, enter t
 
 > Of course, you can also write directly, but this may not be conducive to possible subsequent multilingual adaptation.
 
+> Eventually, this document can be in non-English - whatever you want.
+
 #### Other language files
 
 For other language files, name the file in ISO 639-1 and ISO 3166-2 formats. Such as: `en-us`, `zh-cn`, etc.
@@ -129,4 +150,6 @@ It is best to have the same number of lines as the English language file above.
 
 #### AddSkins_XY.inc / Configuration on page Y of "Add Skins" category X
 
-# How to write a skin in Quanto
+### PreviewIcon / Preview icons
+
+# How to write a skin
