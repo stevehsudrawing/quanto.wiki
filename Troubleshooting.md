@@ -14,8 +14,6 @@
 >
 > [Media Control doesn't work with my media player.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#media-control-doesnt-work-with-my-media-player)
 >
-> [[Advanced] The extra datas displayed in "CPU", "Driver", "GPU" and "RAM" are incorrect. How do I fix this?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#advanced-the-extra-datas-displayed-in-cpu-driver-gpu-and-ram-are-incorrect-how-do-i-fix-this)
->
 > [[Advanced] What is a weather API key and why? How do I get my own one?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#advanced-what-is-a-weather-api-key-and-why-how-do-i-get-my-own-one)
 
 
@@ -23,14 +21,45 @@
 
 ## For AIDA64 users
 
+Quanto natively supports AIDA64 as a system monitoring feature extension. Usually, you only need to operate in AIDA64. 
+
 1. Open AIDA64, cilck "file" at menu and select "preferences".
+
 2. Down "hardware monitoring" category at the left menu, select "external applications" page, check "enable writing sensor values to Registry" at right, and click "select all" at below.
 
-![405](https://user-images.githubusercontent.com/122773837/212631152-4aab2b2a-5df5-4270-b520-048875fe8f5b.png)
+3. Confirm all the dialog, and refresh Rainmeter. Ensure that AIDA64 is running in the background.
 
-3. Confirm all the dialog, and refresh the skin. Ensure that AIDA64 is running in the background.
+It should be noted that NOT ALL hardware is capable of displaying all extra information due to device differences.
 
-It should be noted that NOT ALL hardware is capable of displaying ALL extra information due to device differences.
+### [Advanced] Objects can be displayed in the software, but not in Quanto. What should I do?
+
+First, the data read by these skins comes from the registry. If the data shows errors, it is possible to read the registry key incorrectly. To correct them, modify them through the skin settings.
+
+You can find this data in the registry. To view them, open the Registry Editor and go to:
+
+> Computer\HKEY_CURRENT_USER\Software\FinalWire\AIDA64\SensorValues
+
+This is a list of data for the AIDA64 sensor.
+
+The key value name is interpreted as follows:
+
+> Layer 1: "Label" or "Value". What we need is the latter.
+>
+> Layer 2: A single letter, such as P, S, T, or V, means power, state, temperature, or voltage, respectively.
+>
+> Layer 3: Short name for hardware.
+>
+> Layer 4: Serial number.
+>
+> (Layer 5: Suffix.)
+
+Take "Value.VGPU1" as an example, its separation can be seen as:
+
+> Value   V   GPU   1
+
+It means the "Value" of the "V (voltage)" of the "1(st)" "GPU (graphics card)", the value of the voltage of the 1st graphics card.
+
+Copy the name of the key value (note that it is the name and not its value), and then open the settings of the skin you want to modify. Select the object you want to fix, then paste, and press Enter to confirm.
 
 ## For HWiNFO users
 
@@ -94,36 +123,6 @@ There are 3 plugins available:
 |[MediaPlayer](https://github.com/i2002/RainmeterMediaPlayer)|i2002|Players which uses Windows API.|Windows 10 1809 or newer is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=39164)
 |[WebNowPlaying](https://github.com/keifufu/WebNowPlaying-Redux-Rainmeter)|tjhrulz|[View on refered repository](https://github.com/keifufu/WebNowPlaying-Redux#supported-websites)|[A browser extension](https://github.com/keifufu/WebNowPlaying-Redux#installing) is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=26619)
 
-# [Advanced] The extra datas displayed in "CPU", "Driver", "GPU" and "RAM" are incorrect. How do I fix this?
-
-First, the data read by these skins comes from the registry. If the data shows errors, it is possible to read the registry key incorrectly. To correct them, modify them through the skin settings.
-
-You can find this data in the registry. To view them, open the Registry Editor and go to:
-
-> Computer\HKEY_CURRENT_USER\Software\FinalWire\AIDA64\SensorValues
-
-This is a list of data for the AIDA64 sensor.
-
-The key value name is interpreted as follows:
-
-> Layer 1: "Label" or "Value". What we need is the latter.
->
-> Layer 2: A single letter, such as P, S, T, or V, means power, state, temperature, or voltage, respectively.
->
-> Layer 3: Short name for hardware.
->
-> Layer 4: Serial number.
->
-> (Layer 5: Suffix.)
-
-Take "Value.VGPU1" as an example, its separation can be seen as:
-
-> Value   V   GPU   1
-
-It means the "Value" of the "V (voltage)" of the "1(st)" "GPU (graphics card)", the value of the voltage of the 1st graphics card.
-
-Copy the name of the key value (note that it is the name and not its value), and then open the settings of the skin you want to modify. Select the object you want to fix, then paste, and press Enter to confirm.
-
 # [Advanced] What is a weather API key and why? How do I get my own one?
 
 > This entry describes the features of the upcoming release.
@@ -153,8 +152,6 @@ An e-mail with a link will be sent to your entered e-mail address. Open it and c
 ### 3. Get your API key
 
 Go to your [API keys](https://home.openweathermap.org/api_keys) page and copy your key.
-
-![image](https://github.com/SteveHsuDrawing/quanto/assets/122773837/331df399-df28-4745-acd8-f4543a440864)
 
 ### 4. Apply it
 
