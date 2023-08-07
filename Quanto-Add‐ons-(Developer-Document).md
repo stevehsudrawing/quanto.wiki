@@ -2,6 +2,8 @@
 
 > This page is still under writing.
 
+> **Readers will be considered skilled in [writing Rainmeter skins](https://docs.rainmeter.net/manual/).**
+
 # What's Add-on
 
 Quanto Add-ons is an extension of Quanto that allows users to create their own widgets based on the look and feel of Quanto.
@@ -34,18 +36,24 @@ A demonstration Add-on is prepared here.
          * [🖼️ ***PackIcon.png***](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)#packiconpng--pack-icon)
       * 📁 CategoryA
          * 📁 AAA
-            * 📄 1x1.ini
-            * 📄 2x2.ini
+            * ⚙️ 1x1.ini
+            * ⚙️ 2x2.ini
          * 📁 BBB
-            * 📄 4x2.ini
-            * 📄 4x4.ini
+            * ⚙️ 4x2.ini
+            * ⚙️ 4x4.ini
+            * 📄 Settings.inc
+            * 📄 SkinSettings0.inc
+            * 📄 SkinSettings1.inc
       * 📁 CategoryB
          * 📁 CCC
-            * 📄 1x1.ini
-            * 📄 2x2.ini
+            * ⚙️ 1x1.ini
+            * ⚙️ 2x2.ini
          * 📁 DDD
-            * 📄 4x2.ini
-            * 📄 4x4.ini
+            * ⚙️ 4x2.ini
+            * ⚙️ 4x4.ini
+            * 📄 Settings.inc
+            * 📄 SkinSettings0.inc
+            * 📄 SkinSettings1.inc
 
 Among them, words with bold font represent required folder/file. These files are described in detail in the following entries.
 
@@ -106,10 +114,25 @@ AO_Inf.(AddonFolderName).Version=(Version. e.g. 1.0.0)
 AO_Inf.(AddonFolderName).Author=(Author's name)
 AO_Inf.(AddonFolderName).License=(License. Optional)
 AO_Inf.(AddonFolderName).ApplyTo=(Applicable version. You can fill in the current version. e.g. 1.31 Release)
+AO_Inf.(AddonFolderName).Website=(Website. Optional)
 
 (AddonFolderName).(CategoryName)_(SkinName).Styles=...
 ...
 ```
+
+In "styles" lines, you can enter skin's styles or sizes (e.g. 1x1; 2x2...) and these variables:
+
+|Variables name|Display in English|Usage|
+|-|-|-|
+|T.sizes_or_styles|size(s) or style(s)|It can be used when it is difficult to describe its various styles or sizes.|
+|T.Special_Settings|Special settings|It has its own settings.|
+|T.Customizable_size|Customizable size|It can be resized by the user.|
+|T.Adaptive|Adaptive|Its size is adaptive and usually does not require the user to set it himself.|
+|T.Windows_10_or_Newer_Required|Windows 10 or newer required|It requires Windows 10 or newer system to function properly.|
+|T.Internet_Connection_Required|Internet connection required|It requires Internet connection to function properly.|
+|T.High-occupancy_Attention|High-occupancy attention|It consumes a lot of system resources.|
+
+When using variables, add # on either side of them. e.g. `4 #T.sizes_or_styles#` -> 4 size(s) or style(s)
 
 #### en-us.inc / English language file
 
@@ -117,6 +140,9 @@ Please write the pronoun of the term or sentence under the section `[Variables]`
 
 ```INI
 [Variables]
+(AddonFolderName).(CategoryName)_(SkinName).Name=...
+...
+
 T.Sample=Sample
 OT.Try_it=&Try it
 S.Widget_Sample.1=The quick brown fox jumped over the lazy dog.
