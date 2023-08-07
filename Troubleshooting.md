@@ -1,6 +1,6 @@
 > # Content
 >
-> [[IMPORTANT] How to configure AIDA64?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#important-how-to-configure-aida64)
+> [[IMPORTANT] How to configure my system monitoring software?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#important-how-to-configure-my-system-monitoring-software
 >
 > [It appears blurry on my high-resolution screen.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#it-appears-blurry-on-my-high-resolution-screen)
 >
@@ -19,17 +19,22 @@
 > [[Advanced] What is a weather API key and why? How do I get my own one?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#advanced-what-is-a-weather-api-key-and-why-how-do-i-get-my-own-one)
 
 
-# [IMPORTANT] How to configure AIDA64?
+# [IMPORTANT] How to configure my system monitoring software?
 
-First, [download AIDA64 Extreme or other versions](https://www.aida64.com/). And then:
+## For AIDA64 users
 
 1. Open AIDA64, cilck "file" at menu and select "preferences".
 2. Down "hardware monitoring" category at the left menu, select "external applications" page, check "enable writing sensor values to Registry" at right, and click "select all" at below.
 
 ![405](https://user-images.githubusercontent.com/122773837/212631152-4aab2b2a-5df5-4270-b520-048875fe8f5b.png)
 
-3. Confirm all the dialog, and refresh the skin. Ensure that AIDA64 is running at the background.
-It should be noted that NOT ALL hardware is capable of displaying ALL extra informations due to device differences.
+3. Confirm all the dialog, and refresh the skin. Ensure that AIDA64 is running in the background.
+
+It should be noted that NOT ALL hardware is capable of displaying ALL extra information due to device differences.
+
+## For HWiNFO users
+
+> This entry is still under writing.
 
 # It appears blurry on my high-resolution screen.
 
