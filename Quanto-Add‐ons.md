@@ -14,9 +14,13 @@
 
 Quanto Add-ons is an extension of Quanto that allows users to create their own widgets based on the look and feel of Quanto.
 
-# For users
+## Official Add-ons
 
-When you downloaded a Add-on (usually a compressed package like this) and want to install it:
+> This entry is still under writing.
+
+# For users (tutorial)
+
+When you downloaded an add-on (usually a compressed package like this) and want to install it:
 
 <img width="480" alt="202308022001" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/ff3dfbd7-46cc-458a-8412-62ee5d8f8245">
 
@@ -30,8 +34,6 @@ When you downloaded a Add-on (usually a compressed package like this) and want t
 
 5. Back to Quanto Settings window, and click "Refresh" icon under "Add-ons List" title. You will see a new option in your list.
 
-<img width="450" alt="202308022007" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/e57635e9-ec8f-497a-b5b8-1b88ca512014">
+<img width="480" alt="202308022007" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/e57635e9-ec8f-497a-b5b8-1b88ca512014">
 
-# For developers
-
-Here is a [Developer Document](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)).
+# [For developers](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document))
