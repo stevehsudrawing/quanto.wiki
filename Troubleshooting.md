@@ -1,6 +1,6 @@
 > # Content
 >
-> [[IMPORTANT] How to configure my system monitoring software?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#important-how-to-configure-my-system-monitoring-software
+> [[IMPORTANT] How to configure my system monitoring software?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#important-how-to-configure-my-system-monitoring-software)
 >
 > [It appears blurry on my high-resolution screen.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#it-appears-blurry-on-my-high-resolution-screen)
 >
