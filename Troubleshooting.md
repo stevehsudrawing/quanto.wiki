@@ -35,27 +35,29 @@ It should be noted that NOT ALL hardware is capable of displaying all extra info
 
 First, the data read by these skins comes from the registry. If the data shows errors, it is possible to read the registry key incorrectly. To correct them, modify them through the skin settings.
 
-You can find this data in the registry. To view them, open the Registry Editor and go to:
+You can find this data in the registry. To view them, open the Registry Editor (Win+R -> Enter "regedit.exe") and go to:
 
-> Computer\HKEY_CURRENT_USER\Software\FinalWire\AIDA64\SensorValues
+* Computer\HKEY_CURRENT_USER\Software\FinalWire\AIDA64\SensorValues
 
 This is a list of data for the AIDA64 sensor.
 
 The key value name is interpreted as follows:
 
-> Layer 1: "Label" or "Value". What we need is the latter.
->
-> Layer 2: A single letter, such as P, S, T, or V, means power, state, temperature, or voltage, respectively.
->
-> Layer 3: Short name for hardware.
->
-> Layer 4: Serial number.
->
-> (Layer 5: Suffix.)
+* Layer 1: "Label" or "Value". What we need is the latter.
+
+* Layer 2: A single letter, such as P, S, T, or V, means power, state, temperature, or voltage, respectively.
+
+* Layer 3: Short name for hardware.
+
+* Layer 4: Serial number.
+
+* (Layer 5: Suffix.)
 
 Take "Value.VGPU1" as an example, its separation can be seen as:
 
-> Value   V   GPU   1
+|Value|V|GPU|1|
+|-|-|-|-|
+|Value|Voltage|Graphics card|1st|
 
 It means the "Value" of the "V (voltage)" of the "1(st)" "GPU (graphics card)", the value of the voltage of the 1st graphics card.
 
