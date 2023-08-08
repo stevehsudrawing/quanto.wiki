@@ -1,6 +1,6 @@
 > This page describes the features of the upcoming release.
 
-> This page is still under writing.
+> This page is still under writing, and files here cannot be downloaded temporarily.
 
 > **Readers will be considered skilled in [writing Rainmeter skins](https://docs.rainmeter.net/manual/).**
 
@@ -11,6 +11,10 @@ Quanto Add-ons is an extension of Quanto that allows users to create their own w
 To create an Add-on, you first need to understand the Add-on file structure and details.
 
 A demonstration Add-on is prepared here.
+
+||Name|Version|For Quanto|Description||
+|-|-|-|-|-|-|
+|<img width="32" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/8b48b9d8-ed97-49dd-a7a4-3b133a771840">|Sample|0.0.1|1.31.X Release|This is a sample add-on, which showcases the specification.|⬇️|
 
 ## A possible directory tree
 
