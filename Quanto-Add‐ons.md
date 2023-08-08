@@ -2,14 +2,6 @@
 
 ![3](https://github.com/SteveHsuDrawing/quanto/assets/122773837/e4c5473e-59c1-40e1-92df-922dfe08b83c)
 
-> # Content
-> 
-> [What's it?](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons/#whats-it)
-> 
-> [For users](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons/#for-users)
-> 
-> [For developers](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons/#for-developers)
-
 # What's it?
 
 Quanto Add-ons is an extension of Quanto that allows users to create their own widgets based on the look and feel of Quanto.
