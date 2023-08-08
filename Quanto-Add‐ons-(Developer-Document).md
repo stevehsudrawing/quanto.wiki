@@ -14,7 +14,7 @@ A demonstration Add-on is prepared here.
 
 ||Name|Version|For Quanto|Description||
 |-|-|-|-|-|-|
-|<img width="32" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/8b48b9d8-ed97-49dd-a7a4-3b133a771840">|Sample|0.0.1|1.31.X Release|This is a sample add-on, which showcases the specification.|⬇️|
+|<img width="32" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/8b48b9d8-ed97-49dd-a7a4-3b133a771840">|Sample|0.0.1|1.31.X|This is a sample add-on, which showcases the specification.|⬇️|
 
 ## A possible directory tree
 
