@@ -1,9 +1,3 @@
-> # Content
->
-> ["Settings of Quanto" Window](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#settings-of-quanto-window)
->
-> [Specific settings of a skin](https://github.com/SteveHsuDrawing/quanto/wiki/Personalization#specific-settings-of-a-skin)
-
 # "Quanto Settings" Window
 
 The window is looked like this:
