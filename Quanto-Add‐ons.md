@@ -16,7 +16,11 @@ Quanto Add-ons is an extension of Quanto that allows users to create their own w
 
 ## Official Add-ons
 
-> This entry is still under writing.
+> This entry is still under writing, and files here cannot be downloaded temporarily.
+
+||Name|Version|Supported version of Quanto|Description||
+|-|-|-|-|-|-|
+|<img width="32" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/6958ad7e-b513-4c42-96cc-79dd39bb605e">|HWiNFO Support|1.0.0|1.31.X Release|An alternative for detailed system monitoring.|⬇️|
 
 # For users (tutorial)
 
