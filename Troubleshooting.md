@@ -67,6 +67,12 @@ Copy the name of the key value (note that it is the name and not its value), and
 
 > This entry is still under writing.
 
+# I'm a Windows 8/8.1 user. After installing Quanto and applying layout, I can't run Rainmeter anymore!
+
+First of all, after applying the layout, about the reason why Rainmeter always crashes, we have already pinpointed out - **MediaPlayer plugins do not support Windows 8**, and all preset layouts come with a widget "Media Control", which may use this plugin.
+
+You can go to `X:\Users\(Your username)\AppData\Roaming\Rainmeter\Plugins` to delete `MediaPlayer.dll`, then retry to run Rainmeter.
+
 # It appears blurry on my high-resolution screen.
 
 Follow it:
