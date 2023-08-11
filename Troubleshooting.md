@@ -209,8 +209,6 @@ Press and hold Ctrl and right-click it, then uncheck that option.
 
 # Media Control doesn't work with my media player.
 
-> This entry describes the features of the upcoming release.
-
 First of all, you need to make sure you're using one of these players and that you set its setting correctly.
 
 There are 3 plugins available:
@@ -222,8 +220,6 @@ There are 3 plugins available:
 |[WebNowPlaying](https://github.com/keifufu/WebNowPlaying-Redux-Rainmeter)|tjhrulz|[View on refered repository](https://github.com/keifufu/WebNowPlaying-Redux#supported-websites)|[A browser extension](https://github.com/keifufu/WebNowPlaying-Redux#installing) is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=26619)
 
 # [Advanced] What is a weather API key and why? How do I get my own one?
-
-> This entry describes the features of the upcoming release.
 
 Quanto uses **OpenWeatherMap** to receive weather informations, which requires a valid API key.
 
