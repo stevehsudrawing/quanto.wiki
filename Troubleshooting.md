@@ -37,9 +37,7 @@ It should be noted that NOT ALL hardware is capable of displaying all extra info
 
 First, the data read by these skins comes from the registry. If the data shows errors, it is possible to read the registry key incorrectly. To correct them, modify them through the skin settings.
 
-You can find this data in the registry. To view them, open the Registry Editor (Win+R -> Enter "regedit.exe") and go to:
-
-* Computer\HKEY_CURRENT_USER\Software\FinalWire\AIDA64\SensorValues
+You can find this data in the registry. To view them, open the Registry Editor (Win+R -> Enter "regedit.exe") and go to `Computer\HKEY_CURRENT_USER\Software\FinalWire\AIDA64\SensorValues`.
 
 This is a list of data for the AIDA64 sensor.
 
@@ -67,7 +65,97 @@ Copy the name of the key value (note that it is the name and not its value), and
 
 ## For HWiNFO users
 
-> This entry is still under writing.
+HWiNFO is a free software that is more customizable and informative. Therefore, I personally recommend this software.
+
+### Download, install and configure HWiNFO
+
+1. Go to [HWiNFO Official Website](https://www.hwinfo.com/) to download the latest version of HWiNFO, no matter installer or portable executable file.
+
+> If you are currently running a 64-bit system, please use the 64-bit version.
+
+2. When you open it for the first time, a window like this may pop up. Check "Sensors-only", then click "Start".
+
+<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/4eee3a8f-4363-406d-8475-412d89fb0b20"></div>
+
+3. You will open Sensors Status. Click "⚙️" below.
+
+<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/703dc479-8328-447d-b88b-fbace386ed1a"></div>
+
+4. You will open Sensor Settings. Select "HWiNFO Gadget" at the top, and check "Enable reporting to Gadget" below.
+
+<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/b102bbfa-f975-4b0f-b2f3-51d719bf6569"></div>
+
+5. If you need to make an entry available:
+   
+   1. Click this entry in the window.
+   
+   2. Check "Report value in Gadget". 
+   
+   3. **Once you've made all the entries you need available, you'll need to look at the list from the beginning and record the index of the enabled entries. This will facilitate subsequent setups.**
+
+6. When you're done, click OK and let HWiNFO keep running in the background.
+
+> In order to prevent HWiNFO from being turned off by mistake and to be able to turn on HWiNFO when booting, please open the Main Settings and then set them as shown in the figure below.
+>
+> <div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/adac1eeb-4603-458c-bb44-72cd06536f4d"></div>
+
+
+Here are the entries we need:
+
+- Battery
+   - Wear Level
+   - Voltage
+- CPU
+   - Temperature
+   - Clock
+   - Voltage
+   - Power
+- Drive (Hard Disk)
+   - Temperature
+   - Read Rate
+   - Write Rate
+   - Remaining Life
+- Cooling Fans
+   - Rate
+- GPU
+   - Usage
+   - Memory Usage
+   - Temperature
+   - Clock
+   - Voltage
+   - Power
+- RAM
+   - Temperature
+   - Clock
+   - Voltage
+
+> We understand that the above terms may not correspond one-to-one, so please set them up according to your device. If you don't have some of the above entries, you can ignore them.
+
+### Configure Quanto
+
+1. You should download and [install](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons#for-users-tutorial) this add-on first:
+
+||Name|Version|For Quanto|Description||
+|-|-|-|-|-|-|
+|<img width="32" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/6958ad7e-b513-4c42-96cc-79dd39bb605e">|HWiNFO Support|1.0.0|1.31.X|An alternative for detailed system monitoring.|[⬇️](https://github.com/SteveHsuDrawing/quanto/releases/download/1.31/HWiNFOSupport.7z)|
+
+2. You will see "HWiNFO Support" appears in the window, click it.
+
+3. Add "Configuration Entry" skin. Then you'll see a "⚙️" displayed at the top left of the screen, click it.
+
+4. You will open the configuration file with the text editor you set. **Enter the *INDEX* corresponding to the above entry.** Then, **save it in *UTF-16 LE* or *ANSI* encoding.**
+
+<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/29db8a2e-8e19-4075-bbb8-7d0b12a9c2ff"></div>
+
+### If you forget the index corresponding to these entries
+
+You can still view them through Sensor Settings in HWiNFO.
+
+<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/3acbb4a9-6f5c-4f3c-9ac2-a040709274df"></div>
+
+Or open Registry Editor and go to `Computer\HKEY_CURRENT_USER\Software\HWiNF064\VSB`. Follow these tips to query the index.
+
+<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/08a80d65-2bb0-4704-9cfc-6731914165b2"></div>
 
 # I'm a Windows 8/8.1 user. After installing Quanto and applying layout, I can't run Rainmeter anymore!
 
