@@ -2,6 +2,10 @@
 >
 > [[IMPORTANT] How to configure my system monitoring software?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#important-how-to-configure-my-system-monitoring-software)
 >
+> - [For AIDA64 users](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#for-aida64-users)
+>
+> - [For HWiNFO users](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#for-hwinfo-users)
+>
 > [I'm a Windows 8/8.1 user. After installing Quanto and applying layout, I can't run Rainmeter anymore!](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#im-a-windows-881-user-after-installing-quanto-and-applying-layout-i-cant-run-rainmeter-anymore)
 >
 > [It appears blurry on my high-resolution screen.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#it-appears-blurry-on-my-high-resolution-screen)
