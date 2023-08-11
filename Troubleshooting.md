@@ -65,9 +65,9 @@ Copy the name of the key value (note that it is the name and not its value), and
 
 ## For HWiNFO users
 
-HWiNFO is a free software that is more customizable and informative. Therefore, I personally recommend this software.
+HWiNFO is a free software for individuals that is more customizable and informative. Therefore, I personally recommend this software.
 
-### Download, install and configure HWiNFO
+### Download and configure HWiNFO
 
 1. Go to [HWiNFO Official Website](https://www.hwinfo.com/) to download the latest version of HWiNFO, no matter installer or portable executable file.
 
@@ -79,11 +79,11 @@ HWiNFO is a free software that is more customizable and informative. Therefore, 
 
 3. You will open Sensors Status. Click "⚙️" below.
 
-<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/703dc479-8328-447d-b88b-fbace386ed1a"></div>
+<div align="center"><img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/703dc479-8328-447d-b88b-fbace386ed1a"></div>
 
 4. You will open Sensor Settings. Select "HWiNFO Gadget" at the top, and check "Enable reporting to Gadget" below.
 
-<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/b102bbfa-f975-4b0f-b2f3-51d719bf6569"></div>
+<div align="center"><img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/b102bbfa-f975-4b0f-b2f3-51d719bf6569"></div>
 
 5. If you need to make an entry available:
    
@@ -95,9 +95,9 @@ HWiNFO is a free software that is more customizable and informative. Therefore, 
 
 6. When you're done, click OK and let HWiNFO keep running in the background.
 
-> In order to prevent HWiNFO from being turned off by mistake and to be able to turn on HWiNFO when booting, please open the Main Settings and then set them as shown in the figure below.
+> In order to prevent HWiNFO from being turned off by mistake and to be able to turn on HWiNFO when booting, please open the Main Settings and then set them as shown in the image below.
 >
-> <div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/adac1eeb-4603-458c-bb44-72cd06536f4d"></div>
+> <div align="center"><img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/adac1eeb-4603-458c-bb44-72cd06536f4d"></div>
 
 
 Here are the entries we need:
@@ -151,11 +151,11 @@ Here are the entries we need:
 
 You can still view them through Sensor Settings in HWiNFO.
 
-<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/3acbb4a9-6f5c-4f3c-9ac2-a040709274df"></div>
+<div align="center"><img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/3acbb4a9-6f5c-4f3c-9ac2-a040709274df"></div>
 
 Or open Registry Editor and go to `Computer\HKEY_CURRENT_USER\Software\HWiNF064\VSB`. Follow these tips to query the index.
 
-<div align="center"><img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/08a80d65-2bb0-4704-9cfc-6731914165b2"></div>
+<div align="center"><img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/08a80d65-2bb0-4704-9cfc-6731914165b2"></div>
 
 # I'm a Windows 8/8.1 user. After installing Quanto and applying layout, I can't run Rainmeter anymore!
 
