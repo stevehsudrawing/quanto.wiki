@@ -237,22 +237,20 @@ Quanto has a default API key, but you may need to get your own API key when the 
 
 ## How to get one?
 
-### 1. Create an account
+1. **Create an account**
 
-Go to [this page](https://home.openweathermap.org/users/sign_up) and register a new account or sign in, if you're already have one.
+   Go to [this page](https://home.openweathermap.org/users/sign_up) and register a new account or sign in, if you're already have one. You can left "Company" input blank, and in "Purpose" input select "Weather widget or app".
 
-You can left "Company" input blank, and in "Purpose" input select "Weather widget or app".
+2. **Confirm your e-mail address**
 
-### 2. Confirm your e-mail address
+   An e-mail with a link will be sent to your entered e-mail address. Open it and click on the confirmation link.
 
-An e-mail with a link will be sent to your entered e-mail address. Open it and click on the confirmation link.
+3. **Get your API key**
 
-### 3. Get your API key
+   Go to your [API keys](https://home.openweathermap.org/api_keys) page and copy your key.
 
-Go to your [API keys](https://home.openweathermap.org/api_keys) page and copy your key.
+4. **Apply it**
 
-### 4. Apply it
-
-Open Global Settings and go to Region Settings page, click the textbox in API Key option, then paste and press Enter.
+   Open Global Settings and go to Region Settings page, click the textbox in API Key option, then paste and press Enter.
 
 > If you going to use this API key for another skins, keep in mind that it would only work if the skins uses OpenWeatherMap as forecast provider.
