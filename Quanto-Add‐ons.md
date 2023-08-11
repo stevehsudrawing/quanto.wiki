@@ -1,5 +1,3 @@
-> This entry describes the features of the upcoming release.
-
 ![3](https://github.com/SteveHsuDrawing/quanto/assets/122773837/e4c5473e-59c1-40e1-92df-922dfe08b83c)
 
 # What's it?
