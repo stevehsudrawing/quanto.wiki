@@ -235,6 +235,8 @@ Quanto uses **OpenWeatherMap** to receive weather informations, which requires a
 >
 > -- [OpenWeatherMap](https://openweathermap.org/appid)
 
+> Due to a bug, neither the code nor the message in the "Format error" message can be displayed.
+
 ## About Error Code: 429
 
 The API key used by Quanto is the free plan, which has a significant request limitation for public use, which causes the weather widget to be unavailable temporarily. At this point you need to get your own API key.
