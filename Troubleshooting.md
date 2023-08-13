@@ -21,6 +21,8 @@
 > [Media Control doesn't work with my media player.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#media-control-doesnt-work-with-my-media-player)
 >
 > [[Advanced] What is a weather API key and why? How do I get my own one?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#advanced-what-is-a-weather-api-key-and-why-how-do-i-get-my-own-one)
+>
+> - [About Error Code: 429](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#about-error-code-429)
 
 
 # [IMPORTANT] How to configure my system monitoring software?
@@ -233,7 +235,9 @@ Quanto uses **OpenWeatherMap** to receive weather informations, which requires a
 >
 > -- [OpenWeatherMap](https://openweathermap.org/appid)
 
-Quanto has a default API key, but you may need to get your own API key when the number of visits is reached.
+## About Error Code: 429
+
+The API key used by Quanto is the free plan, which has a significant request limitation for public use, which causes the weather widget to be unavailable temporarily. At this point you need to get your own API key.
 
 ## How to get one?
 
