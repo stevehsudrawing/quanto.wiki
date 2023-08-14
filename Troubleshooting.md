@@ -22,8 +22,13 @@
 >
 > [[Advanced] What is a weather API key and why? How do I get my own one?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#advanced-what-is-a-weather-api-key-and-why-how-do-i-get-my-own-one)
 >
+> - [About Error Code: 401](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#about-error-code-401)
+> 
 > - [About Error Code: 429](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#about-error-code-429)
-
+> 
+> - [How to get one?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#how-to-get-one)
+>
+>   - About Error Code: 401
 
 # [IMPORTANT] How to configure my system monitoring software?
 
@@ -237,26 +242,81 @@ Quanto uses **OpenWeatherMap** to receive weather informations, which requires a
 
 > Due to a bug, neither the code nor the message in the "Format error" message can be displayed.
 
+
+## About Error Code: 401
+
+This error may occur if you are using your own API key. It is important to note that having an API key **does not mean access to weather services**. You must [have a plan in at least one subscription](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#3-subscribe-the-free-plan).
+
 ## About Error Code: 429
 
 The API key used by Quanto is the free plan, which has a significant request limitation for public use, which causes the weather widget to be unavailable temporarily. At this point you need to get your own API key.
 
 ## How to get one?
 
-1. **Create an account**
+### 1. Go to [OpenWeatherMap Website](https://openweathermap.org/) and sign in or create an account
 
-   Go to [this page](https://home.openweathermap.org/users/sign_up) and register a new account or sign in, if you're already have one. You can left "Company" input blank, and in "Purpose" input select "Weather widget or app".
+If you don't have an account, click `Create an Account`.
+   
+> If you already have an account, enter your account number and password and click `Submit`, and skip to step 3.
+   
+<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/99f05390-ed98-4fd5-b64e-b72bd868cebb"></div>
 
-2. **Confirm your e-mail address**
+### 2. Create a new account
+   
+Enter a username, a valid email address, and a valid password. When you're done, click `Create Account`.
+   
+> Due to space constraints, this image has been simplified. 
+>
+> Orange boxes indicate options that must be checked.
 
-   An e-mail with a link will be sent to your entered e-mail address. Open it and click on the confirmation link.
+> Sometimes you may be asked to pass reCaptcha.
 
-3. **Get your API key**
+<div align="center"><img width="500" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/c43eee1d-8054-4fe3-9ca4-0ce0e4d0cef0"></div>
 
-   Go to your [API keys](https://home.openweathermap.org/api_keys) page and copy your key.
+And then you will see this pop-up window. Select `Weather widget for web` as your purpose, and then click `Save`.
 
-4. **Apply it**
+<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/af154d4d-cb04-4a61-868b-b3884f76fb5d"></div>
 
-   Open Global Settings and go to Region Settings page, click the textbox in API Key option, then paste and press Enter.
+At the same time, you will receive an email. Click `Verify your email`, and under normal circumstances, the interface like Image 2 will be displayed.
+
+<div align="center"><img height="270" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/65da18d2-948d-4fd9-9cb8-60600f3bed09"> <img height="270" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/7264f729-246d-4f72-8a79-ba4fc9fab71d"></div>
+
+### 3. Subscribe the free plan
+
+> If you're already subscribed to a plan, skip it.
+
+For individuals, a free plan is enough to use. Click `API` at the top, then click `Subscribe` under the title "One Call API 3.0".
+
+<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/173e6ad2-517a-499b-aa71-1638ce96d7f8"></div>
+
+Or click `Billing plans`, then click `Subscribe` on the same line as `Base plan`.
+
+<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/fdbf37eb-66f5-4dcf-869a-9257b71022ca"></div>
+
+If you have never filled in your own billing information, this page will pop up. Please fill in the necessary information and click `Continue to payment`.
+
+<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/61bb40af-fddd-4cc7-b1b0-05aa4d474769"></div>
+
+Enter your card account to complete the transaction. Once completed, you will be redirected to this page, and if you see such a message, the subscription is successful.
+
+> It takes some time for the subscription plan to take effect.
+
+> In fact, this plan allows you to send 1000 requests in a day, but the excess will be charged at €0.12 per 100. So I personally recommend setting `Calls per day` to 1000.
+
+<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/78ccbc3d-1b7b-471c-a2ee-86c6abaf6959"></div>
+
+> After that, you can check your subscription here.
+
+### 4. Get your API key
+
+Click `API keys` to see your API key. Copy one of them.
+
+<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/991d1ecf-2b17-45aa-96e7-6254c0275d2a"></div>
+
+> It is important to note that having an API key **does not mean access to weather services**. You must have a plan in at least one subscription.
+
+### 5. Apply it
+
+Open `Quanto Settings`, click `Region Settings`, then click `Click to Modify` on the same line as `API Key`. Just paste, and press `Enter`.
 
 > If you going to use this API key for another skins, keep in mind that it would only work if the skins uses OpenWeatherMap as forecast provider.
