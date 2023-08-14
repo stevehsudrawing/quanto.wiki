@@ -27,8 +27,6 @@
 > - [About Error Code: 429](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#about-error-code-429)
 > 
 > - [How to get one?](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#how-to-get-one)
->
->   - About Error Code: 401
 
 # [IMPORTANT] How to configure my system monitoring software?
 
