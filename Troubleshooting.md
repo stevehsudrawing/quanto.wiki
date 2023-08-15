@@ -10,6 +10,8 @@
 >
 > [It appears blurry on my high-resolution screen.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#it-appears-blurry-on-my-high-resolution-screen)
 >
+> [I'm a Windows 10 user. When I enable the blur effect, dragging the window appears sluggish.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#im-a-windows-10-user-when-i-enable-the-blur-effect-dragging-the-window-appears-sluggish)
+>
 > [It slowed down my computer.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#it-slowed-down-my-computer)
 >
 > [Some widgets behave abnormally.](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#some-widgets-behave-abnormally)
@@ -174,8 +176,6 @@ You can go to `X:\Users\(Your username)\AppData\Roaming\Rainmeter\Plugins` to de
 
 # It appears blurry on my high-resolution screen.
 
-Follow it:
-
 1. Find the executable program/shortcut of Rainmeter.
 
 2. Right-click it, and select "properties".
@@ -187,6 +187,10 @@ Follow it:
 4.2. To Windows 7/8/8.1: check "Disable display scaling on high DPI settings".
 
 5. Confirm all and restart Rainmeter process.
+
+# I'm a Windows 10 user. When I enable the blur effect, dragging the window appears sluggish.
+
+Try switching another `Type` for the blur effect, such as switching from `Acyric` to `Blur`, and turning off `Global Blur Effect`.
 
 # It slowed down my computer.
 
