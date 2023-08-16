@@ -1,5 +1,3 @@
-> This page describes the features of the upcoming release.
-
 > This page is still under writing, and files here cannot be downloaded temporarily.
 
 > **Readers will be considered skilled in [writing Rainmeter skins](https://docs.rainmeter.net/manual/).**
@@ -121,7 +119,7 @@ AO_Inf.(AddonFolderName).ApplyTo=(Applicable version. You can fill in the curren
 AO_Inf.(AddonFolderName).Website=(Website. Optional)
 
 (AddonFolderName).(CategoryName)_(SkinName).Styles=...
-...
+; ...
 ```
 
 In "styles" lines, you can enter skin's styles or sizes (e.g. 1x1; 2x2...) and these variables:
@@ -145,7 +143,7 @@ Please write the pronoun of the term or sentence under the section `[Variables]`
 ```INI
 [Variables]
 (AddonFolderName).(CategoryName)_(SkinName).Name=...
-...
+; ...
 
 T.Sample=Sample
 OT.Try_it=&Try it
@@ -175,6 +173,69 @@ It is best to have the same number of lines as the English language file above.
 ### Pages / Pages folder
 
 #### AddSkins_Global.inc / Global configuration for the Add Skins page
+
+It is divided into two parts.
+
+> Unless otherwise specified, the following serial numbers are arranged from left to right.
+
+##### Large category
+
+The document must have the following paragraphs:
+
+```INI
+[Variables]
+P1X.Hidden=(0/1)
+; ... (1-5)
+P5X.Hidden=(0/1)
+
+P1X.Name=(Display name)
+; ... (1-5)
+P5X.Name=(Display name)
+
+P1X.Folder=(Folder name)
+; ... (1-5)
+P5X.Folder=(Folder name)
+```
+
+`P(Large Category Index)X.Hidden` determines whether the large category is displayed or not. 0 means show and 1 means hide.
+
+`P(Large Category Index)X.Name` represents what name the category will display in Quanto Settings.
+
+`P(Large Category Index)X.Folder` represents which folder the large category will call. This refers to the folder in the root directory of Add-ons. If you follow the above example, you need to fill in `CategoryA` and `CategoryB` here.
+
+##### Small category
+
+> Unless otherwise specified, the following serial numbers are arranged from left to right.
+
+The document must have the following paragraphs:
+
+```INI
+P11.Hidden=0
+; ... (11-15)
+P15.Hidden=0
+
+P11.Name=(Display name)
+; ... (11-15)
+P15.Name=(Display name)
+
+P21.Hidden=0
+; ... (21-25)
+P25.Hidden=0
+
+P21.Name=(Display name)
+; ... (21-25)
+P25.Name=(Display name)
+
+; ...... (1X-5X)
+
+P51.Hidden=0
+; ... (51-55)
+P55.Hidden=0
+
+P51.Name=(Display name)
+; ... (51-55)
+P55.Name=(Display name)
+```
 
 #### AddSkins_11.inc / Configuration on page 1 of "Add Skins" category 1
 
