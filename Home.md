@@ -18,4 +18,4 @@
 >
 > ## [Quanto Add-ons](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons)
 >
-> Learn about Quanto Add-ons. (For users and developers)
+> Learn about Quanto Add-ons. (For users and [developers](https://github.com/SteveHsuDrawing/quanto/wiki/Quanto-Add%E2%80%90ons-(Developer-Document)))
