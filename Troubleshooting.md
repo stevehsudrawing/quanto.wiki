@@ -224,12 +224,11 @@ Press and hold Ctrl and right-click it, then uncheck that option.
 
 First of all, you need to make sure you're using one of these players and that you set its setting correctly.
 
-There are 3 plugins available:
+There are 2 plugins available:
 
 |Plugin Name|Provider|Supported Players|Additional Conditions|Details|
 |-|-|-|-|-|
 |NowPlaying|Rainmeter|[View on Rainmeter Manual](https://docs.rainmeter.net/manual/measures/nowplaying/#playerlist)|-|[Rainmeter Manual](https://docs.rainmeter.net/manual/measures/nowplaying)|
-|[MediaPlayer](https://github.com/i2002/RainmeterMediaPlayer)|i2002|Players which uses Windows API.|Windows 10 1809 or newer is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=39164)
 |[WebNowPlaying](https://github.com/keifufu/WebNowPlaying-Redux-Rainmeter)|tjhrulz|[View on refered repository](https://github.com/keifufu/WebNowPlaying-Redux#supported-websites)|[A browser extension](https://github.com/keifufu/WebNowPlaying-Redux#installing) is required.|[Rainmeter Forum](https://forum.rainmeter.net/viewtopic.php?t=26619)
 
 # [Advanced] What is a weather API key and why? How do I get my own one?
