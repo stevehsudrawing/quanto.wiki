@@ -241,16 +241,13 @@ Quanto uses **OpenWeatherMap** to receive weather informations, which requires a
 >
 > -- [OpenWeatherMap](https://openweathermap.org/appid)
 
-> Due to a bug, neither the code nor the message in the "Format error" message can be displayed.
-
-
 ## About Error Code: 401
 
 This error may occur if you are using your own API key. It is important to note that having an API key **does not mean access to weather services**. You must [have a plan in at least one subscription](https://github.com/SteveHsuDrawing/quanto/wiki/Troubleshooting#3-subscribe-the-free-plan).
 
 ## About Error Code: 429
 
-The API key used by Quanto is the free plan, which has a significant request limitation for public use, which causes the weather widget to be unavailable temporarily. At this point you need to get your own API key.
+This error code indicates that you have exceeded your daily access limit. You can wait for the next day to refresh the access count and extend the `Refresh Rate` in the `Skin Settings`.
 
 ## How to get one?
 
